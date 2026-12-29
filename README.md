@@ -17,6 +17,7 @@ Follow me on X: https://x.com/chrissavov
 | Cantina | April 2025 | OP Labs interop | 1 L - 2 I | 3/432 | N/A |
 | Cantina | November 2026 | Morpho Midnight Adapter | 3 I | | [Link](https://github.com/morpho-org/vault-v2/blob/8353eb969f896d9bb1812171ba1f7ab6560b498c/audits/2026-11-23-midnight-adapter-competition-cantina.pdf) |
 | Immunefi | November 2026 | Plether | 1 C | | [Link](https://drive.google.com/file/d/1xmNgA5B6c9RORq_tgUP4UIqnTeGhtlIy/view) |
+| Immunefi | December 2026 | Polyester | 1 C - 1 H | | N/A |
 
 ## Development work
 
